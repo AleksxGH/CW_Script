@@ -157,7 +157,7 @@ def save_results(original_df, filename, names, result_data):
 
 def main():
     input_file = r'C:\Users\user\Desktop\CW_Script\Example17.xlsx'
-    output_file = r'test1'
+    output_file = r'test2'
 
     df, n, k, quotas, matrix_np, names = load_data(input_file)
 
